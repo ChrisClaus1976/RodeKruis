@@ -1,0 +1,7 @@
+{
+    "require": {
+        "shuchkin/simplexls": "^0.9.14",
+        "shuchkin/simplexlsx": "^0.8.29",
+        "spipu/html2pdf": "^5.2"
+    }
+}

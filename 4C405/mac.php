@@ -1,0 +1,4 @@
+<?php
+
+	$gegevens=$POST['nr'];
+?>
